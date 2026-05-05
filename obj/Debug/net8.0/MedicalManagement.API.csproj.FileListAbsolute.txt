@@ -346,3 +346,4 @@ D:\aya osos\SmartOralDiagnosis\backend\obj\Debug\net8.0\MedicalManagement.API.pd
 D:\aya osos\SmartOralDiagnosis\backend\obj\Debug\net8.0\MedicalManagement.API.genruntimeconfig.cache
 D:\aya osos\SmartOralDiagnosis\backend\obj\Debug\net8.0\ref\MedicalManagement.API.dll
 >>>>>>> 7b6b2d8697bbe576dc6cd85d55aeff6b13549d24
+D:\aya osos\SmartOralDiagnosis\backend\bin\Debug\net8.0\MedicalManagement.API.exe
